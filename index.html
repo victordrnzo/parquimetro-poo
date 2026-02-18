@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Parquímetro Digital</h1>
+
+    <section>
+        <h3>Tabela de Valores</h3>
+        <table>
+            <tr>
+                <td><strong>R$ 1,00</strong></td>
+                <td>- 30 minutos</td>
+            </tr>
+            <tr>
+                <td><strong>R$ 1,75</strong></td>
+                <td>- 60 minutos</td>
+            </tr>
+            <tr>
+                <td><strong>R$ 3,00</strong></td>
+                <td>- 120 minutos (Máximo)</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section>
+        <p>
+            <label for="inValor">Valor R$: </label>
+            <input type="number" id="inValor" step="0.01" min="0" placeholder="0.00">
+        </p>
+        <button id="btnConfirmar">Confirmar Depósito</button>
+    </section>
+
+    <section>
+        <h2 id="outTempo"></h2>
+        <h2 id="outTroco"></h2>
+        <p id="outMensagem" style="color: red;"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
